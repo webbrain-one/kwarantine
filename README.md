@@ -1,3 +1,5 @@
+
+
 # Kwarantine is a light-weight hypervisor Coming soon!
 
 ![Kwarantine](https://web.archive.org/web/20210529223532im_/https://kwarantine.xyz/static/img/arch1.png)
@@ -20,7 +22,7 @@ Thanks!
 
 * **Kwarantine** is a thin hypervisor that directly runs containers/workers on the hardware (no VMs). It uses hardware virtualization extensions, MMU, and page tables to provide the same level of security as VMs. Each container runs with a separate copy of the host kernel so that vulnerabilities/bugs are isolated. It does not use QEMU. We will post detailed technical docs on design/features and performance evaluation soon.
 
-# Use caes
+# Use cases
 
 * Secure isolation of apps/services w/o the virtualization tax
 * Long running serverless workers
